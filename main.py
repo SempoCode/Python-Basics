@@ -18,3 +18,11 @@ if __name__ == "__main__":
     try:        print(mu.divide(a, 0))
     except ValueError as e:        print(e)
 
+    try:        print(mu.factorial(-1))
+    except ValueError as e:        print(e)
+    try:        print(mu.square_root(-1))
+    except ValueError as e:        print(e)
+    
+print(dir(mu))
+
+print(help(mu.__loader__))
